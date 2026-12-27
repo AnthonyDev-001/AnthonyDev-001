@@ -1,16 +1,14 @@
-## Hi there 👋
+# Uchechukwu Anthony Nnadi
 
-<!--
-**AnthonyDev-001/AnthonyDev-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering undergraduate, University of Nigeria Nsukka. Data Science Intern at DataraFlow.
 
-Here are some ideas to get you started:
+## Building
+- Solar-powered modular cold storage for Nigerian markets
+- ZenithScan AI, offline plant disease detection for smallholder farmers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, SQL, Data Analysis, Web Scraping, SolidWorks, CAD
+
+## Links
+- LinkedIn https://www.linkedin.com/in/uchechukwu-nnadi-80416b279/
+- Medium https://medium.com/@nnadianthony25
